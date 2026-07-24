@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Meri Pehli Website</title>
+
+  <style>
+    body {
+      background-color: lightblue;
+      font-family: Arial;
+      text-align: center;
+    }
+
+    h1 {
+      color: darkblue;
+    }
+
+    h2 {
+      color: purple;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    img {
+      border-radius: 50%;
+      border: 4px solid white;
+    }
+
+    ul {
+      list-style-position: inside;
+    }
+
+    .card {
+      background-color: white;
+      width: 400px;
+      margin: 50px auto;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px gray;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Namaste!</h1>
+
+    <img src="C:\Users\moment\Downloads\nikhil phto.jpeg" alt="Meri photo" width="200">
+
+    <h2>Mere baare mein</h2>
+    <p>Mujhe web development seekhna pasand hai.</p>
+
+    <h2>Meri pasand</h2>
+    <ul>
+      <li>Cricket</li>
+      <li>Music</li>
+      <li>Web development</li>
+    </ul>
+
+    <a href="https://www.google.com">Google kholo</a>
+    <br></br>
+    <button onclick="hello()">muje click karo</button>"
+    <p id="message"></p>
+  </div>
+  
+  <script>
+    function hello() {
+      document.getElementById("message").innerHTML = "Thank you! Aapne button click kiya.";
+    }
+  </script>
+
+</body>
+</html>
